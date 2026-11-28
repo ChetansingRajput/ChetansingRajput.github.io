@@ -6,7 +6,7 @@
 📧 **Email:** chetansingkrajput1129@gmail.com
 
 ## Biography
-Dr. Chetansing Rajput is a medical graduate of Nair Hospital, Mumbai University, and serves as Assistant Commissioner for the Government of Maharashtra. He is a researcher in pure mathematics and high energy physics. In 2025, he received the Maharashtra Udyog Ratna Award ([Times Spotlight](https://www.scribd.com/document/838773151/Times-Spotlight-Nashik-2025-Pg1)).
+Dr. Chetansing Rajput is a medical graduate of Nair Hospital, Mumbai University, and serves as [Assistant Commissioner for the Government of Maharashtra](https://www.mahagst.gov.in/public/uploads/contact/1762104287NASHIK%20OFFICE_0.pdf). He is a researcher in pure mathematics and high energy physics. In 2025, he received the Maharashtra Udyog Ratna Award ([Times Spotlight](https://www.scribd.com/document/838773151/Times-Spotlight-Nashik-2025-Pg1)).
 
 ## Research Interests
 * The Pythagorean Angle Lattice (PAL) framework and the Omni-Metallic family
@@ -14,6 +14,51 @@ Dr. Chetansing Rajput is a medical graduate of Nair Hospital, Mumbai University,
 * Algebraic Number Theory, Cyclotomic Fields, and Spectral Theory
 * Integer Sequences and Arithmetic Geometry
 * X-rays and High Energy Physics
+
+## Notable Publications
+* C. Rajput and H. Manjunath, *[Metallic means and Pythagorean triples](https://nntdm.net/volume-30-2024/number-1/184-194/)*, Notes on Number Theory and Discrete Mathematics, vol. 30, no. 1, pp. 184-194, 2024.
+* C. Rajput, *[Deca-metallic ratios: a base-10 analogue of metallic means with their geometric origin in primitive Pythagorean triples](https://doi.org/10.51846/jnhm.v2i2.5488)*, Journal of New Horizons in Mathematics, vol. 2, no. 2, pp. 25-58, 2026.
+* C. Rajput, *[The Pythagorean angle lattice and the omni-metallic framework: arithmetic bridges and spectral relations](https://doi.org/10.5281/zenodo.23122625)*, Asia Mathematika, vol. 10, no. 2, pp. 83-98, 2026.
+* C. Rajput, *[The Universal Pythagorean Angle Lattice: Converging to pi, e, gamma, zeta(3), Catalan's Constant, and the Golden Ratio](https://pandianeducationaltrust.com/data/uploads/pjms-pandian-journal-of-mathematical-studies-files/pjms-volume-5-issue-1-july-2026/1-%20Chetansing%20Rajput.pdf)*, Pandian Journal of Mathematical Sciences, vol. 5, no. 1, pp. 1-12, 2026.
+* C. Rajput, *[Golden Ratio](https://doi.org/10.24297/jam.v20i.8945)*, Journal of Advances in Mathematics, vol. 20, pp. 19-42, 2021.
+
+## Contribution, Impact and Citation
+The 2024 paper *[Metallic means and Pythagorean triples](https://nntdm.net/volume-30-2024/number-1/184-194/)* is cited in the Wikipedia article on "[Metallic mean](https://en.wikipedia.org/wiki/Metallic_mean#cite_note-6)". 
+
+This work introduced the quarter-angle identity cot(θ/4) for primitive Pythagorean triangles, which precisely yields the values of generalized metallic means. Key contributions derived from this framework include:
+* Establishing a novel connection between algebraic number theory and Diophantine geometry.
+* Identifying the [Golden Ratio within primitive Pythagorean triples](https://pandianeducationaltrust.com/data/uploads/pjms-pandian-journal-of-mathematical-studies-files/pjms-volume-5-issue-1-july-2026/1-%20Chetansing%20Rajput.pdf).
+* Proving primitive Pythagorean triples as [universal constant generators](https://doi.org/10.5281/zenodo.22234214), yielding algebraic, logarithmic, and transcendental constants.
+* Generalizing these foundational concepts to introduce a novel mathematical framework: the [Pythagorean Angle Lattice](https://www.asiamath.org/article/vol10iss2/AM-2608-10211.html#about).
+
+## International Collaboration
+Dr. Rajput has engaged in international research collaborations, notably co-authoring work with researchers affiliated with leading global institutions.
+* **Inria, Université Côte d'Azur, France:** Co-authored with researchers from Inria on "Metallic means and Pythagorean triples" (2024).
+  * **Institutional Repository:** [HAL Open Science (Inria)](https://inria.hal.science/hal-04811668)
+  * **Paper:** [Metallic means and Pythagorean triples](https://nntdm.net/volume-30-2024/number-1/184-194/)
+
+## Applied Sciences & Innovation
+* Indian Patent No. 408336, *[A Gas Discharge Tube for Generating Ionization Radiation](https://doi.org/10.5281/zenodo.21271399)*, Government of India, Patent Office, Granted 30 September 2022.
+* C. Rajput, Electro-Chemical Oscillations: *[Reciprocal Potential Oscillations across the Electrolytic Cells Connected in Series](https://doi.org/10.5539/ijc.v8n1p32)*, International Journal of Chemistry, vol. 8, no. 1, 2016.
+
+## Public Safety & Radiological Protection
+* [Field detection of unshielded industrial gamma radiography at Phils Heavy Engineering Private Limited, Padgha, Thane District.](https://doi.org/10.5281/ZENODO.22847666)
+* [National News Channel Coverage of the Padgha radiation incident.](https://youtu.be/RjmAHXJwmx4?si=zFltElorN34WBcL4)
+* [Field detection of X-ray radiation from Lalit Pipe Factory, Varaskol, Shahapur tehsil, Thane District.](https://www.researchgate.net/publication/399681955_Radiation_From_Pipe_Factory_Ionizing_Radiation_On_Highway_Radiographic_Testing_Non-Destructive_Testing_Radiation_Hazards)
+* [National News Channel Coverage of the Lalit Pipe Factory radiation incident.](https://youtu.be/YWAm35EUi8M?si=t5DVs_AK34oRBQE-)
+* Detection of illegal Thorium-232 doping in consumer goods sold on online shopping portals.
+* Filed a Writ Petition, [WP/13091/2026 in the Bombay High Court](https://bombayhighcourt.gov.in/bhc/casestatus/casenumber), against the Union of India, Department of Atomic Energy, AERB, BARC, and industrial entities to address these public safety hazards.
+
+## OEIS Contributions (Online Encyclopedia of Integer Sequences)
+
+**Original Sequences Contributed:**
+* [A399405](https://oeis.org/A399405), [A400851](https://oeis.org/A400851), [A399776](https://oeis.org/A399776), [A401326](https://oeis.org/A401326): Deca-Lucas sequences of the Deca-Metallic Ratios.
+
+**OEIS Edits:**
+* [A083102](https://oeis.org/A083102), [A127261](https://oeis.org/A127261), [A180226](https://oeis.org/A180226), [A190005](https://oeis.org/A190005), [A190953](https://oeis.org/A190953), [A057093](https://oeis.org/A057093): Added citations linking to the primary publication.
+
+**OEIS Citation:**
+* Cited in the OEIS CiteR page: *[Metallic Ratios: Beyond the Golden Ratio](https://share.google/cTg2MlW0cCmGZyZxn)*, Journal of Advances in Mathematics (2021).
 
 ## Academic Profiles
 
@@ -31,53 +76,14 @@ Dr. Chetansing Rajput is a medical graduate of Nair Hospital, Mumbai University,
 * **Research Works :** [Chetansing Rajput Research Works](https://sites.google.com/view/chetansingrajput/home?authuser=8)
 * **Research Page :** [Chetansing Rajput Research Page](https://chetansing-rajput-research.endearinghyssop.chatgpt.site/#research)
 
-## Publications
-* C. Rajput and H. Manjunath, *[Metallic means and Pythagorean triples](https://nntdm.net/volume-30-2024/number-1/184-194/)*, Notes on Number Theory and Discrete Mathematics, vol. 30, no. 1, pp. 184-194, 2024.
-* C. Rajput, *[Deca-metallic ratios: a base-10 analogue of metallic means with their geometric origin in primitive Pythagorean triples](https://doi.org/10.51846/jnhm.v2i2.5488)*, Journal of New Horizons in Mathematics, vol. 2, no. 2, pp. 25-58, 2026.
-* C. Rajput, *[The Pythagorean angle lattice and the omni-metallic framework: arithmetic bridges and spectral relations](https://doi.org/10.5281/zenodo.23122625)*, Asia Mathematika, vol. 10, no. 2, pp. 83-98, 2026.
-* C. Rajput, *[The Universal Pythagorean Angle Lattice: Converging to pi, e, gamma, zeta(3), Catalan's Constant, and the Golden Ratio](https://pandianeducationaltrust.com/data/uploads/pjms-pandian-journal-of-mathematical-studies-files/pjms-volume-5-issue-1-july-2026/1-%20Chetansing%20Rajput.pdf)*, Pandian Journal of Mathematical Sciences, vol. 5, no. 1, pp. 1-12, 2026.
-* C. Rajput, *[Golden Ratio](https://doi.org/10.24297/jam.v20i.8945)*, Journal of Advances in Mathematics, vol. 20, pp. 19-42, 2021.
-
-## Contribution, Impact and Citation
-
-The 2024 paper *[Metallic means and Pythagorean triples](https://nntdm.net/volume-30-2024/number-1/184-194/)* is cited in the Wikipedia article on "[Metallic mean](https://en.wikipedia.org/wiki/Metallic_mean#cite_note-6)". 
-
-This work introduced the quarter-angle identity cot(θ/4) for primitive Pythagorean triangles, which precisely yields the values of generalized metallic means. Key contributions derived from this framework include:
-* Establishing a novel connection between algebraic number theory and Diophantine geometry.
-* Identifying the [Golden Ratio within primitive Pythagorean triples](https://pandianeducationaltrust.com/data/uploads/pjms-pandian-journal-of-mathematical-studies-files/pjms-volume-5-issue-1-july-2026/1-%20Chetansing%20Rajput.pdf).
-* Proving primitive Pythagorean triples as [universal constant generators](https://doi.org/10.5281/zenodo.22234214), yielding algebraic, logarithmic, and transcendental constants.
-
-## International Collaboration
-
-Dr. Rajput has engaged in international research collaborations, notably co-authoring work with researchers affiliated with leading global institutions.
-
-* **Inria, Université Côte d'Azur, France:** Co-authored with researchers from Inria on "Metallic means and Pythagorean triples" (2024).
-  * **Paper:** [Metallic means and Pythagorean triples](https://nntdm.net/volume-30-2024/number-1/184-194/)
-  * **Institutional Repository:** [HAL Open Science (Inria)](https://inria.hal.science/hal-04811668)
-    
-## OEIS Contributions
-**Original Sequences Contributed:**
-* [A399405](https://oeis.org/A399405), [A400851](https://oeis.org/A400851), [A399776](https://oeis.org/A399776), [A401326](https://oeis.org/A401326): Deca-Lucas sequences of the Deca-Metallic Ratios.
-
-**OEIS Edits:**
-* [A083102](https://oeis.org/A083102), [A127261](https://oeis.org/A127261), [A180226](https://oeis.org/A180226), [A190005](https://oeis.org/A190005), [A190953](https://oeis.org/A190953), [A057093](https://oeis.org/A057093): Added citations linking to the primary publication.
-
-**OEIS Citation:**
-* Cited in the OEIS CiteR page: *[Metallic Ratios: Beyond the Golden Ratio](https://share.google/cTg2MlW0cCmGZyZxn)*, Journal of Advances in Mathematics (2021).
-
-## Applied Sciences & Innovation
-* Indian Patent No. 408336, *[A Gas Discharge Tube for Generating Ionization Radiation](https://doi.org/10.5281/zenodo.21271399)*, Government of India, Patent Office, Granted 30 September 2022.
-* C. Rajput, Electro-Chemical Oscillations: *[Reciprocal Potential Oscillations across the Electrolytic Cells Connected in Series](https://doi.org/10.5539/ijc.v8n1p32)*, International Journal of Chemistry, vol. 8, no. 1, 2016.
-
-## Public Safety & Radiological Protection
-* [Field detection of unshielded industrial gamma radiography at Phils Heavy Engineering Private Limited, Padgha, Thane District.](https://doi.org/10.5281/ZENODO.22847666)
-* [National News Channel Coverage of the Padgha radiation incident.](https://youtu.be/RjmAHXJwmx4?si=zFltElorN34WBcL4)
-* [Field detection of X-ray radiation from Lalit Pipe Factory, Varaskol, Shahapur tehsil, Thane District.](https://www.researchgate.net/publication/399681955_Radiation_From_Pipe_Factory_Ionizing_Radiation_On_Highway_Radiographic_Testing_Non-Destructive_Testing_Radiation_Hazards)
-* [National News Channel Coverage of the Lalit Pipe Factory radiation incident.](https://youtu.be/YWAm35EUi8M?si=t5DVs_AK34oRBQE-)
-* Detection of illegal Thorium-232 doping in consumer goods sold on online shopping portals.
-* Filed a Writ Petition, [WP/13091/2026 in the Bombay High Court](https://bombayhighcourt.gov.in/bhc/casestatus/casenumber), against the Union of India, Department of Atomic Energy, AERB, BARC, and industrial entities to address these public safety hazards.
-
-## Preprints
+## Select Preprints
+* C. Rajput, *[The Critical Action of the Pythagorean Angle Lattice: Dark Rays, Explicit Finite Parts, Effective Rates and Convex-Cutoff Tomography](https://doi.org/10.5281/ZENODO.24625603)*, Preprint, Zenodo, 2026.
+* C. Rajput, *[Monotonicity of the Critical Action of the Pythagorean Angle Lattice: Phase Lock, Resonance and the Sharp √5 Barrier](https://doi.org/10.5281/ZENODO.24624585)*, Preprint, Zenodo, 2026.
+* C. Rajput, *[Negative Shells of the Pythagorean Angle Lattice under Integral Shears: the Parity Dichotomy, the Linear Barrier 4/√3, Prime-Power Filters and Pell Collisions](https://doi.org/10.5281/ZENODO.24585558)*, Preprint, Zenodo, 2026.
+* C. Rajput, *[Runs, Renormalisation and Inverse Problems for the Pythagorean Angle Lattice](https://doi.org/10.5281/ZENODO.24585104)*, Preprint, Zenodo, 2026.
+* C. Rajput, *[The Gap Law of the Pythagorean Angle Lattice: Marked Equidistribution, the Yule-Simon Determinant Law, a Universal Spacing Distribution and Exact Arithmetic Densities](https://doi.org/10.5281/ZENODO.24583792)*, Preprint, Zenodo, 2026.
+* C. Rajput, *[Arithmetic and Galois Theory of the Pythagorean Angle Lattice: Prime Angles, the Division Spectrum of Consecutive Angles, Degrees at Every Depth and Kummer Degrees of Gap Networks](https://doi.org/10.5281/ZENODO.24566050)*, Preprint, Zenodo, 2026.
+* C. Rajput, *[Dyadic Division Towers of the Angle Difference in the Pythagorean Angle Lattice: Cyclotomic Descent, Exact Decoding, Power Resonance and Arithmetic Moduli](https://doi.org/10.5281/ZENODO.24565217)*, Preprint, Zenodo, 2026.
 * C. Rajput, *[The Pythagorean Angle Lattice and the Gaps between Rational Points on the Unit Circle: Determinants, Correlations and Runs](https://doi.org/10.5281/ZENODO.23974969)*, Preprint, Zenodo, 2026.
 * C. Rajput, *[Depth Arithmetic of the Pythagorean Angle Lattice: The Divisibility Index, Depth Genealogies and Depth Spectra](https://doi.org/10.5281/ZENODO.24056297)*, Preprint, Zenodo, 2026.
 * C. Rajput, *[Real Parts of Gaussian Powers on the Pythagorean Angle Lattice: Seed Counts, Value Spectra and Primitive Divisors](https://doi.org/10.5281/ZENODO.24058982)*, Preprint, Zenodo, 2026.
