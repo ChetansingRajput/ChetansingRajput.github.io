@@ -57,6 +57,10 @@ Dr. Rajput has engaged in international research collaborations, notably co-auth
 **OEIS Edits:**
 * [A083102](https://oeis.org/A083102), [A127261](https://oeis.org/A127261), [A180226](https://oeis.org/A180226), [A190005](https://oeis.org/A190005), [A190953](https://oeis.org/A190953), [A057093](https://oeis.org/A057093): Added citations linking to the primary publication.
 
+**Related Research:**
+* C. Rajput, *[OEIS: Integer Sequences Associated with the Deca-Metallic Ratios](https://zenodo.org/records/23732953)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Deca-metallic ratios: a base-10 analogue of metallic means with their geometric origin in primitive Pythagorean triples](https://journals.uol.edu.pk/JNHM/article/view/5488)*, Journal of New Horizons in Mathematics, 2026.
+
 **OEIS Citation:**
 * Cited in the OEIS CiteR page: *[Metallic Ratios: Beyond the Golden Ratio](https://share.google/cTg2MlW0cCmGZyZxn)*, Journal of Advances in Mathematics (2021).
 
