@@ -76,39 +76,39 @@ Dr. Rajput has engaged in international research collaborations, notably co-auth
 * **Research Works :** [Chetansing Rajput Research Works](https://sites.google.com/view/chetansingrajput/home?authuser=8)
 * **Research Page :** [Chetansing Rajput Research Page](https://chetansing-rajput-research.endearinghyssop.chatgpt.site/#research)
 
-## Select Preprints
-* C. Rajput, *[The Critical Action of the Pythagorean Angle Lattice: Dark Rays, Explicit Finite Parts, Effective Rates and Convex-Cutoff Tomography](https://doi.org/10.5281/ZENODO.24625603)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Monotonicity of the Critical Action of the Pythagorean Angle Lattice: Phase Lock, Resonance and the Sharp √5 Barrier](https://doi.org/10.5281/ZENODO.24624585)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Negative Shells of the Pythagorean Angle Lattice under Integral Shears: the Parity Dichotomy, the Linear Barrier 4/√3, Prime-Power Filters and Pell Collisions](https://doi.org/10.5281/ZENODO.24585558)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Runs, Renormalisation and Inverse Problems for the Pythagorean Angle Lattice](https://doi.org/10.5281/ZENODO.24585104)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[The Gap Law of the Pythagorean Angle Lattice: Marked Equidistribution, the Yule-Simon Determinant Law, a Universal Spacing Distribution and Exact Arithmetic Densities](https://doi.org/10.5281/ZENODO.24583792)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Arithmetic and Galois Theory of the Pythagorean Angle Lattice: Prime Angles, the Division Spectrum of Consecutive Angles, Degrees at Every Depth and Kummer Degrees of Gap Networks](https://doi.org/10.5281/ZENODO.24566050)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Dyadic Division Towers of the Angle Difference in the Pythagorean Angle Lattice: Cyclotomic Descent, Exact Decoding, Power Resonance and Arithmetic Moduli](https://doi.org/10.5281/ZENODO.24565217)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[The Pythagorean Angle Lattice and the Gaps between Rational Points on the Unit Circle: Determinants, Correlations and Runs](https://doi.org/10.5281/ZENODO.23974969)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Depth Arithmetic of the Pythagorean Angle Lattice: The Divisibility Index, Depth Genealogies and Depth Spectra](https://doi.org/10.5281/ZENODO.24056297)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Real Parts of Gaussian Powers on the Pythagorean Angle Lattice: Seed Counts, Value Spectra and Primitive Divisors](https://doi.org/10.5281/ZENODO.24058982)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Sign Cubes of the Pythagorean Angle Lattice: Winding Carries, Reed-Muller Cosets and Rounded Affine Reconstruction](https://doi.org/10.5281/ZENODO.24056079)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Consecutive Angles of the Pythagorean Angle Lattice: Skeletons, an Exact Gap Formula, the Cubic Law and the Critical Constant](https://doi.org/10.5281/ZENODO.24059155)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Dyadic Galois Theory of the Pythagorean Angle Lattice: Degrees, Galois Images and the 2-adic Coordinate of Depth](https://doi.org/10.5281/ZENODO.24059060)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Diophantine Structure and Symbolic Dynamics of the Pythagorean Angle Lattice: Separation of Powers, Rounding Shadows, Discrepancy Languages and a Forest of Half-Angle Cotangents](https://doi.org/10.5281/ZENODO.24059260)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Mahler Measures, Heights and Integer Values of the Pythagorean Angle Lattice: the Catalan Law, Exact Inversion and Multiplicities](https://doi.org/10.5281/ZENODO.24059418)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[The Pythagorean Angle Lattice and Minkowski's Question-Mark Function: Rényi Spectrum and Extremal Local Dimensions](https://doi.org/10.5281/ZENODO.23634525)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[The Pythagorean Angle Lattice and the Calkin-Wilf Tree: Exact Dimension, a Lagrange Theorem and the Lyapunov Constant](https://doi.org/10.5281/ZENODO.23632480)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Matching gaps in the Pythagorean angle lattice: exact gaps, density and the lifetime spectrum](https://doi.org/10.5281/ZENODO.23609298)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Odd-depth arithmetic of the Pythagorean angle lattice: exact depth, Galois structure, field lattices and realization heights](https://doi.org/10.5281/ZENODO.23609096)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Dynamics and statistics of the Pythagorean angle lattice: the forest law, coincidence multiplicities and arithmetic populations](https://doi.org/10.5281/ZENODO.23608725)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Covering Laws for Powers of the Pythagorean Angle Lattice: Pell Twins and a Ternary Invariant](https://doi.org/10.5281/ZENODO.23438673)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[A Symmetric Gaussian Cubic Form on the Pythagorean Angle Lattice: Unit Triples, a Z[√3] Composition Law and Pell Symmetries](https://doi.org/10.5281/ZENODO.23438352)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Degree Rigidity in the Pythagorean Angle Lattice](https://doi.org/10.5281/ZENODO.23398349)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Cyclotomic Square-Return Rigidity in the Pythagorean Angle Lattice](https://doi.org/10.5281/ZENODO.23397466)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Dyadic Division Towers of the Angle Difference in the Pythagorean Angle Lattice: Cyclotomic Descent, Exact Decoding, Power Resonance and Arithmetic Moduli](https://doi.org/10.5281/ZENODO.23303124)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[The Pythagorean Angle Lattice in Quantum Mechanics: Exact Spin Rotations, Gate Synthesis Obstructions and Arithmetic No-Go Theorems for Quantum Computation](https://doi.org/10.5281/ZENODO.23283560)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[The Pythagorean Angle Lattice: Exponent Walls, Elliptic Closure and Dyadic Division](https://doi.org/10.5281/ZENODO.23282315)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Canonical Difference Dynamics in the Pythagorean Angle Lattice: Return Laws, Holonomy Collapse, Collisions, Division Height and Prime-Power Folding](https://doi.org/10.5281/ZENODO.23281354)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[Critical Walls in the Pythagorean Angle Lattice: Affine Division, Depth Spectra, Galois Packets, Dyadic Wall Primes and the Arithmetic of the Equal-Leg Wall](https://doi.org/10.5281/ZENODO.23219915)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[The Statistics of the Pythagorean Angle Lattice: Gaps, Colours, Correlations and Extremes](https://doi.org/10.5281/ZENODO.23855441)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[The Arithmetic of the Pythagorean Angle Lattice: Growth, Hardy Sums, Norm Shells and Depth Layers](https://doi.org/10.5281/ZENODO.23854676)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[The Dynamics of the Pythagorean Angle Lattice: the Forest, its Outer Limit Set and the Stern 3-adic Walk](https://doi.org/10.5281/ZENODO.23854084)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[The Universal Metallic Family n + sqrt(n^2 + N): Base-N Shift Laws, Decimal-Metallic Layers, and Primitive Pythagorean Triples](https://doi.org/10.5281/ZENODO.23878941)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[OEIS : Integer Sequences Associated with the Deca-Metallic Ratios](https://doi.org/10.5281/ZENODO.23732953)*, Preprint, Zenodo, 2026.
-* C. Rajput, *[The Genealogy of the Pythagorean Angle Lattice: Angular Census, Cubic Carries and Transfer Operators](https://doi.org/10.5281/ZENODO.23853480)*, Preprint, Zenodo, 2026.
+## Select Manuscripts
+* C. Rajput, *[The Critical Action of the Pythagorean Angle Lattice: Dark Rays, Explicit Finite Parts, Effective Rates and Convex-Cutoff Tomography](https://doi.org/10.5281/ZENODO.24625603)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Monotonicity of the Critical Action of the Pythagorean Angle Lattice: Phase Lock, Resonance and the Sharp √5 Barrier](https://doi.org/10.5281/ZENODO.24624585)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Negative Shells of the Pythagorean Angle Lattice under Integral Shears: the Parity Dichotomy, the Linear Barrier 4/√3, Prime-Power Filters and Pell Collisions](https://doi.org/10.5281/ZENODO.24585558)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Runs, Renormalisation and Inverse Problems for the Pythagorean Angle Lattice](https://doi.org/10.5281/ZENODO.24585104)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[The Gap Law of the Pythagorean Angle Lattice: Marked Equidistribution, the Yule-Simon Determinant Law, a Universal Spacing Distribution and Exact Arithmetic Densities](https://doi.org/10.5281/ZENODO.24583792)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Arithmetic and Galois Theory of the Pythagorean Angle Lattice: Prime Angles, the Division Spectrum of Consecutive Angles, Degrees at Every Depth and Kummer Degrees of Gap Networks](https://doi.org/10.5281/ZENODO.24566050)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Dyadic Division Towers of the Angle Difference in the Pythagorean Angle Lattice: Cyclotomic Descent, Exact Decoding, Power Resonance and Arithmetic Moduli](https://doi.org/10.5281/ZENODO.24565217)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[The Pythagorean Angle Lattice and the Gaps between Rational Points on the Unit Circle: Determinants, Correlations and Runs](https://doi.org/10.5281/ZENODO.23974969)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Depth Arithmetic of the Pythagorean Angle Lattice: The Divisibility Index, Depth Genealogies and Depth Spectra](https://doi.org/10.5281/ZENODO.24056297)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Real Parts of Gaussian Powers on the Pythagorean Angle Lattice: Seed Counts, Value Spectra and Primitive Divisors](https://doi.org/10.5281/ZENODO.24058982)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Sign Cubes of the Pythagorean Angle Lattice: Winding Carries, Reed-Muller Cosets and Rounded Affine Reconstruction](https://doi.org/10.5281/ZENODO.24056079)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Consecutive Angles of the Pythagorean Angle Lattice: Skeletons, an Exact Gap Formula, the Cubic Law and the Critical Constant](https://doi.org/10.5281/ZENODO.24059155)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Dyadic Galois Theory of the Pythagorean Angle Lattice: Degrees, Galois Images and the 2-adic Coordinate of Depth](https://doi.org/10.5281/ZENODO.24059060)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Diophantine Structure and Symbolic Dynamics of the Pythagorean Angle Lattice: Separation of Powers, Rounding Shadows, Discrepancy Languages and a Forest of Half-Angle Cotangents](https://doi.org/10.5281/ZENODO.24059260)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Mahler Measures, Heights and Integer Values of the Pythagorean Angle Lattice: the Catalan Law, Exact Inversion and Multiplicities](https://doi.org/10.5281/ZENODO.24059418)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[The Pythagorean Angle Lattice and Minkowski's Question-Mark Function: Rényi Spectrum and Extremal Local Dimensions](https://doi.org/10.5281/ZENODO.23634525)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[The Pythagorean Angle Lattice and the Calkin-Wilf Tree: Exact Dimension, a Lagrange Theorem and the Lyapunov Constant](https://doi.org/10.5281/ZENODO.23632480)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Matching gaps in the Pythagorean angle lattice: exact gaps, density and the lifetime spectrum](https://doi.org/10.5281/ZENODO.23609298)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Odd-depth arithmetic of the Pythagorean angle lattice: exact depth, Galois structure, field lattices and realization heights](https://doi.org/10.5281/ZENODO.23609096)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Dynamics and statistics of the Pythagorean angle lattice: the forest law, coincidence multiplicities and arithmetic populations](https://doi.org/10.5281/ZENODO.23608725)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Covering Laws for Powers of the Pythagorean Angle Lattice: Pell Twins and a Ternary Invariant](https://doi.org/10.5281/ZENODO.23438673)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[A Symmetric Gaussian Cubic Form on the Pythagorean Angle Lattice: Unit Triples, a Z[√3] Composition Law and Pell Symmetries](https://doi.org/10.5281/ZENODO.23438352)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Degree Rigidity in the Pythagorean Angle Lattice](https://doi.org/10.5281/ZENODO.23398349)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Cyclotomic Square-Return Rigidity in the Pythagorean Angle Lattice](https://doi.org/10.5281/ZENODO.23397466)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Dyadic Division Towers of the Angle Difference in the Pythagorean Angle Lattice: Cyclotomic Descent, Exact Decoding, Power Resonance and Arithmetic Moduli](https://doi.org/10.5281/ZENODO.23303124)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[The Pythagorean Angle Lattice in Quantum Mechanics: Exact Spin Rotations, Gate Synthesis Obstructions and Arithmetic No-Go Theorems for Quantum Computation](https://doi.org/10.5281/ZENODO.23283560)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[The Pythagorean Angle Lattice: Exponent Walls, Elliptic Closure and Dyadic Division](https://doi.org/10.5281/ZENODO.23282315)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Canonical Difference Dynamics in the Pythagorean Angle Lattice: Return Laws, Holonomy Collapse, Collisions, Division Height and Prime-Power Folding](https://doi.org/10.5281/ZENODO.23281354)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Critical Walls in the Pythagorean Angle Lattice: Affine Division, Depth Spectra, Galois Packets, Dyadic Wall Primes and the Arithmetic of the Equal-Leg Wall](https://doi.org/10.5281/ZENODO.23219915)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[The Statistics of the Pythagorean Angle Lattice: Gaps, Colours, Correlations and Extremes](https://doi.org/10.5281/ZENODO.23855441)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[The Arithmetic of the Pythagorean Angle Lattice: Growth, Hardy Sums, Norm Shells and Depth Layers](https://doi.org/10.5281/ZENODO.23854676)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[The Dynamics of the Pythagorean Angle Lattice: the Forest, its Outer Limit Set and the Stern 3-adic Walk](https://doi.org/10.5281/ZENODO.23854084)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[The Universal Metallic Family n + sqrt(n^2 + N): Base-N Shift Laws, Decimal-Metallic Layers, and Primitive Pythagorean Triples](https://doi.org/10.5281/ZENODO.23878941)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[OEIS : Integer Sequences Associated with the Deca-Metallic Ratios](https://doi.org/10.5281/ZENODO.23732953)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[The Genealogy of the Pythagorean Angle Lattice: Angular Census, Cubic Carries and Transfer Operators](https://doi.org/10.5281/ZENODO.23853480)*, Manuscript, Zenodo, 2026.
