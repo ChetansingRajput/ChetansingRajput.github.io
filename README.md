@@ -81,6 +81,14 @@ Dr. Rajput has engaged in international research collaborations, notably co-auth
 * **Research Page :** [Chetansing Rajput Research Page](https://chetansing-rajput-research.endearinghyssop.chatgpt.site/#research)
 
 ## Select Manuscripts
+* C. Rajput, *[The Division of Pythagorean Angles: Metallic Means, Silver Plateaus and a Golden Exception](https://doi.org/10.5281/ZENODO.24899126)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Consecutive Angles in the Pythagorean Angle Lattice: the Division Spectrum, Degrees at Every Depth and Kummer Degrees of Gap Networks](https://doi.org/10.5281/ZENODO.24876128)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Degree and Galois Structure of the Pythagorean Angle Lattice](https://doi.org/10.5281/ZENODO.24877269)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Depth Arithmetic of the Pythagorean Angle Lattice: The difference map, joint and rounding depths, and the 2-adic coordinate](https://doi.org/10.5281/ZENODO.24876861)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Dyadic Division Branches of the Pythagorean Angle Lattice: Explicit Kummer Theory on the Norm-One Torus and the 2-adic Coordinate of Depth](https://doi.org/10.5281/ZENODO.24893013)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Gaps, Heights and Separation in the Pythagorean Angle Lattice](https://doi.org/10.5281/ZENODO.24876616)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Golden Extreme Laws of the Pythagorean Angle Lattice: The Modular Encoding Spectrum, Closed Geodesics and a Multifractal Forest Measure](https://doi.org/10.5281/ZENODO.24898027)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Metallic Thresholds and the Gaussian Root Arithmetic of the Pythagorean Angle Lattice: Joint Rigidity, Zeta Functions and Markov Numbers](https://doi.org/10.5281/ZENODO.24894981)*, Manuscript, Zenodo, 2026.
 * C. Rajput, *[The Critical Action of the Pythagorean Angle Lattice: Dark Rays, Explicit Finite Parts, Effective Rates and Convex-Cutoff Tomography](https://doi.org/10.5281/ZENODO.24625603)*, Manuscript, Zenodo, 2026.
 * C. Rajput, *[Monotonicity of the Critical Action of the Pythagorean Angle Lattice: Phase Lock, Resonance and the Sharp √5 Barrier](https://doi.org/10.5281/ZENODO.24624585)*, Manuscript, Zenodo, 2026.
 * C. Rajput, *[Negative Shells of the Pythagorean Angle Lattice under Integral Shears: the Parity Dichotomy, the Linear Barrier 4/√3, Prime-Power Filters and Pell Collisions](https://doi.org/10.5281/ZENODO.24585558)*, Manuscript, Zenodo, 2026.
