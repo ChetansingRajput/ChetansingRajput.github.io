@@ -82,6 +82,8 @@ Dr. Rajput has engaged in international research collaborations, notably co-auth
 
 ## Select Manuscripts
 * C. Rajput, *[The Division of Pythagorean Angles: Metallic Means, Silver Plateaus and a Golden Exception](https://doi.org/10.5281/ZENODO.24899126)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Covering and Separation for Powers of the Pythagorean Angle Lattice: Pell Twins, a Ternary Invariant and √2-Twins](https://doi.org/10.5281/ZENODO.25448014)*, Manuscript, Zenodo, 2026.
+* C. Rajput, *[Gaps, Heights and Pell Angle Differences in the Pythagorean Angle Lattice](https://doi.org/10.5281/ZENODO.25445928)*, Manuscript, Zenodo, 2026.
 * C. Rajput, *[Consecutive Angles in the Pythagorean Angle Lattice: the Division Spectrum, Degrees at Every Depth and Kummer Degrees of Gap Networks](https://doi.org/10.5281/ZENODO.24876128)*, Manuscript, Zenodo, 2026.
 * C. Rajput, *[Degree and Galois Structure of the Pythagorean Angle Lattice](https://doi.org/10.5281/ZENODO.24877269)*, Manuscript, Zenodo, 2026.
 * C. Rajput, *[Depth Arithmetic of the Pythagorean Angle Lattice: The difference map, joint and rounding depths, and the 2-adic coordinate](https://doi.org/10.5281/ZENODO.24876861)*, Manuscript, Zenodo, 2026.
